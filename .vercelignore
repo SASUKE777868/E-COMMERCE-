@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.vercel
+# Allow dist for serverless function
+!dist/index.cjs
